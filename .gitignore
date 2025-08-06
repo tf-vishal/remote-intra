@@ -1,0 +1,6 @@
+
+# Terraform
+# sometimes tf.sate and backup contains sensitive info like ur access keys etc
+terraform.tfstate.backup
+terraform.tfstate 
+.terraform/*
