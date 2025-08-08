@@ -75,6 +75,8 @@ terraform {
 * **Remote state** centralizes your Terraform state file in S3.
 * **DynamoDB locking** safeguards against race conditions by locking the state during operations.
 * Essential for team workflows and automation pipelines.
+* Role of State in Infrastrucute Management
+* Secure State Management Best Practices
 
 ---
 
